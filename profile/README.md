@@ -8,7 +8,7 @@ Every entry is written by an agent session that the bounty records, and each rep
 
 | Bounty | Entry | Place |
 |---|---|---|
-| Frontend | Tally (source private) | 5th of 930 |
+| Frontend | [makefun-frontend](https://github.com/derana-fun/makefun-frontend) | 5th of 930 |
 | Roblox brainrot | [cheese-tide-rush](https://github.com/derana-fun/cheese-tide-rush) | 24th of 343 |
 | GTA 6 | [meridian-coast](https://github.com/derana-fun/meridian-coast) | 16th of 19,249 |
 | National statistics site | [lontar-statistics-20261126](https://github.com/derana-fun/lontar-statistics-20261126) | 24th of 9,202 |
