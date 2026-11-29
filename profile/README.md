@@ -8,10 +8,10 @@ Every entry is written by an agent session that the bounty records, and each rep
 
 | Bounty | Entry | Place |
 |---|---|---|
-| Frontend | [makefun-frontend](https://github.com/deranalabs/makefun-frontend) | 5th of 930 |
+| Frontend | Tally (source private) | 5th of 930 |
 | Roblox brainrot | [cheese-tide-rush](https://github.com/deranalabs/cheese-tide-rush) | 24th of 343 |
 | GTA 6 | [meridian-coast](https://github.com/deranalabs/meridian-coast) | 16th of 19,249 |
-| National statistics site | [lontar-statistics-20261126](https://github.com/deranalabs/lontar-statistics-20261126) | 24th of 9,202 |
-| Heist game | [heist-game-20261122](https://github.com/deranalabs/heist-game-20261122) | 26th of 7,533 |
+| National statistics site | [lontar-statistics-20261126](https://github.com/derana-fun/lontar-statistics-20261126) | 24th of 9,202 |
+| Heist game | [heist-game-20261122](https://github.com/derana-fun/heist-game-20261122) | 26th of 7,533 |
 
 New entries live in this organization; older ones move here once their bounty has paid out.
